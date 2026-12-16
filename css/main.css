@@ -19,7 +19,7 @@
 }
 
 html {
-	font-size: 20px;
+	font-size: 18px;
 }
 
 body {
@@ -32,23 +32,30 @@ body {
 	font-style: normal;
 }
 
-.block {
-	background-color: var(--color-block);
-	box-shadow: 0 1px 5px var(--color-shadow);
-	border-radius: 10px;
-	margin: 20px auto;
-	width: 70%;
-
-	position: relative;
+.header {
+	padding: 2rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
 }
 
-.block > button {
-	position: absolute;
-	top: 10px;
-	right: 10px;
+.header .logo {
+	font-size: 2rem;
+	font-weight: 700;
 }
 
-.block > h1 {
-	text-align: center;
-	margin-bottom: 10px;
+.header .menu > ul {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.header .menu > ul > li > a {
+	font-weight: 500;
+	color: var(--color-muted);
+	transition: color 0.3s ease;
+}
+
+.header .menu > ul > li > a:hover {
+	color: var(--color-text);
 }
