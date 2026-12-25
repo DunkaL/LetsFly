@@ -27,7 +27,13 @@ button {
 	margin: 0 auto;
 }
 
+.non-select-image {
+	pointer-events: none;
+	user-select: none;
+}
+
 @import 'ui';
 @import 'header';
 @import 'welcome';
 @import 'mission';
+@import 'section_ui';
